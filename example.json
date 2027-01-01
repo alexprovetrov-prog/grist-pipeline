@@ -1,0 +1,4 @@
+[
+ {"id":"D-001","company":"Example North","stage":"qualified","value":100000},
+ {"id":"D-002","company":"Example South","stage":"proposal","value":50000}
+]
